@@ -1,0 +1,26 @@
+# bin
+/bin/
+*.exe
+
+# local env & secrets
+*.local.yaml
+.env
+.env.*
+
+# logs
+*.log
+
+# test & coverage
+coverage.out
+coverage.html
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# local runtime data
+*.db
+data/

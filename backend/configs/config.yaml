@@ -1,0 +1,34 @@
+env: dev
+http:
+  port: 8080
+  shutdown_timeout: 10s
+
+log:
+  level: info
+  format: json
+  time_format: 2006-01-02 15:04:05
+  file_name: app.log
+  file_path: logs
+  file_max_size: 100
+  file_max_backups: 10
+  file_max_age: 30
+  file_compress: true
+
+# PostgreSQL
+pg:
+  dsn: postgres://postgres:postgres@localhost:5432/my_agent?sslmode=disable&search_path=public
+  max_open_conns: 50
+  max_idle_conns: 10
+  conn_max_lifetime: 30m
+
+# Redis
+redis:
+  addr: localhost:6379
+  password:
+  db: 0
+  pool_size: 100
+
+jwt:
+  secret: secret
+  access_ttl: 1h
+  refresh_ttl: 24h
